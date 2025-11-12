@@ -6,7 +6,7 @@ const packageVersion = process.env.npm_package_version;
 export default defineConfig({
   clean: true,
   entry: ["src/index.ts", "src/bin.ts", "src/mcp-server.ts"],
-  format: ["esm"],
+  format: ["cjs"],
   minify: !isDev,
   target: "esnext",
   outDir: "dist",

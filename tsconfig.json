@@ -11,7 +11,7 @@
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "resolveJsonModule": true,
-    "verbatimModuleSyntax": true,
+    // "verbatimModuleSyntax": true,
     "allowJs": true,
     "checkJs": true,
 
